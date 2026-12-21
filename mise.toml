@@ -3,9 +3,6 @@ go = "1.27.5"
 golangci-lint = "2"
 goreleaser = "2"
 
-[env]
-_.file = ".env"
-
 [tasks.test]
 description = "Run Go tests"
 run = "go test ./..."
